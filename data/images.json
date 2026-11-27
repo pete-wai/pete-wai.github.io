@@ -167,6 +167,48 @@
       }
     ]
   },
+  "fr-explorer": {
+    "cover": [
+      {
+        "path": "assets/images/fr-explorer-cover-581d24fee6b4-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 8354
+      },
+      {
+        "path": "assets/images/fr-explorer-cover-581d24fee6b4-720.webp",
+        "width": 720,
+        "height": 480,
+        "bytes": 15896
+      },
+      {
+        "path": "assets/images/fr-explorer-cover-581d24fee6b4-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 19346
+      },
+      {
+        "path": "assets/images/fr-explorer-cover-581d24fee6b4-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 46364
+      }
+    ],
+    "screen": [
+      {
+        "path": "assets/images/fr-explorer-screen-403b77e59b6b-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 3940
+      },
+      {
+        "path": "assets/images/fr-explorer-screen-403b77e59b6b-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 11780
+      }
+    ]
+  },
   "li-saas": {
     "cover": [
       {
@@ -280,16 +322,16 @@
     ],
     "screen": [
       {
-        "path": "assets/images/pdftoweb-screen-1626bd314bae-320.webp",
+        "path": "assets/images/pdftoweb-screen-4ce713a56a49-320.webp",
         "width": 320,
         "height": 200,
-        "bytes": 3008
+        "bytes": 3054
       },
       {
-        "path": "assets/images/pdftoweb-screen-1626bd314bae-640.webp",
+        "path": "assets/images/pdftoweb-screen-4ce713a56a49-640.webp",
         "width": 640,
         "height": 400,
-        "bytes": 8524
+        "bytes": 8906
       }
     ]
   },

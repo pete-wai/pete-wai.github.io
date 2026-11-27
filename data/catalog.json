@@ -108,6 +108,33 @@
     }
   },
   {
+    "title": "CR26 Explorer",
+    "description": "Explore the 2026 FedRAMP rules in 3D and compare obligations across certification types and assurance classes.",
+    "type": "Experiment",
+    "illustration": "sources/illustrations/fr-explorer.png",
+    "repositoryId": 1474942457,
+    "repository": "pete-wai/fr-explorer",
+    "slug": "fr-explorer",
+    "url": "https://pwai.dev/fr-explorer/",
+    "deploymentId": 8120071608,
+    "deployedRevision": "e8a06dd382b2ac951f2b45a96764f3a0d742c3b5",
+    "publishedAt": "2026-11-27T21:58:07Z",
+    "evidenceUrl": "https://api.github.com/repos/pete-wai/fr-explorer/deployments/8120071608/statuses",
+    "screenshot": {
+      "path": "sources/screenshots/fr-explorer.jpg",
+      "capturedAt": "2026-11-27T21:58:17.634Z",
+      "tool": "Headless Google Chrome/154.0.8037.99 via Puppeteer",
+      "url": "https://pwai.dev/fr-explorer/",
+      "deployedRevision": "e8a06dd382b2ac951f2b45a96764f3a0d742c3b5",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "scrollY": 0,
+      "reviewed": true
+    }
+  },
+  {
     "repositoryId": 1462912169,
     "repository": "pete-wai/li-saas",
     "slug": "li-saas",
@@ -166,26 +193,26 @@
     "repository": "pete-wai/pdftoweb",
     "slug": "pdftoweb",
     "url": "https://pwai.dev/pdftoweb/",
-    "deploymentId": 7668694552,
-    "deployedRevision": "01af0161eaa915b7284bda2717b8f0ce308aaebd",
-    "publishedAt": "2026-11-09T23:18:35Z",
-    "evidenceUrl": "https://api.github.com/repos/pete-wai/pdftoweb/deployments/7668694552/statuses",
+    "deploymentId": 8069558600,
+    "deployedRevision": "c2791258409107248e7530976130884ffb0e1e77",
+    "publishedAt": "2026-11-25T21:11:09Z",
+    "evidenceUrl": "https://api.github.com/repos/pete-wai/pdftoweb/deployments/8069558600/statuses",
     "title": "PDFtoWeb",
     "type": "Research",
     "description": "Public reports converted into readable web editions, with searchable text, tables, footnotes, and original PDFs.",
     "illustration": "sources/illustrations/pdftoweb.png",
     "screenshot": {
       "path": "sources/screenshots/pdftoweb.jpg",
+      "capturedAt": "2026-11-27T21:58:06.762Z",
+      "tool": "Headless Google Chrome/154.0.8037.99 via Puppeteer",
       "url": "https://pwai.dev/pdftoweb/",
-      "deployedRevision": "01af0161eaa915b7284bda2717b8f0ce308aaebd",
+      "deployedRevision": "c2791258409107248e7530976130884ffb0e1e77",
       "width": 1280,
       "height": 800,
       "deviceScaleFactor": 1,
       "colorScheme": "light",
       "scrollY": 0,
-      "reviewed": true,
-      "capturedAt": "2026-11-18T14:52:13.928674+00:00",
-      "tool": "Headless Google Chrome 154.0.8037.99 via Playwright"
+      "reviewed": true
     }
   },
   {
