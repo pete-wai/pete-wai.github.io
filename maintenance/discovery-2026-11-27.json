@@ -45,10 +45,10 @@
       "repository": "pete-wai/fr-explorer",
       "slug": "fr-explorer",
       "url": "https://pwai.dev/fr-explorer/",
-      "deploymentId": 8120071608,
-      "deployedRevision": "e8a06dd382b2ac951f2b45a96764f3a0d742c3b5",
-      "publishedAt": "2026-11-27T21:58:07Z",
-      "evidenceUrl": "https://api.github.com/repos/pete-wai/fr-explorer/deployments/8120071608/statuses"
+      "deploymentId": 8120421242,
+      "deployedRevision": "ed73784f19030c319b4be0033162ecc657e69cd3",
+      "publishedAt": "2026-11-27T22:22:39Z",
+      "evidenceUrl": "https://api.github.com/repos/pete-wai/fr-explorer/deployments/8120421242/statuses"
     },
     {
       "repositoryId": 1462912169,

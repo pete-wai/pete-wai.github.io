@@ -196,16 +196,16 @@
     ],
     "screen": [
       {
-        "path": "assets/images/fr-explorer-screen-403b77e59b6b-320.webp",
+        "path": "assets/images/fr-explorer-screen-39c1308a404f-320.webp",
         "width": 320,
         "height": 200,
-        "bytes": 3940
+        "bytes": 5464
       },
       {
-        "path": "assets/images/fr-explorer-screen-403b77e59b6b-640.webp",
+        "path": "assets/images/fr-explorer-screen-39c1308a404f-640.webp",
         "width": 640,
         "height": 400,
-        "bytes": 11780
+        "bytes": 19164
       }
     ]
   },
