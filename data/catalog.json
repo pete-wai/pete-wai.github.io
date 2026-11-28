@@ -135,6 +135,33 @@
     }
   },
   {
+    "repositoryId": 1474993494,
+    "repository": "pete-wai/inforegs-web",
+    "slug": "inforegs-web",
+    "url": "https://pwai.dev/inforegs-web/",
+    "deploymentId": 8121836078,
+    "deployedRevision": "4c45592abb41b4d01076d4175140bdce58923595",
+    "publishedAt": "2026-11-28T00:19:04Z",
+    "evidenceUrl": "https://api.github.com/repos/pete-wai/inforegs-web/deployments/8121836078/statuses",
+    "title": "InfoRegs",
+    "type": "Research",
+    "description": "Explore federal information system requirements through linked laws, policies, standards, and source passages.",
+    "illustration": "sources/illustrations/inforegs-web.png",
+    "screenshot": {
+      "path": "sources/screenshots/inforegs-web.jpg",
+      "url": "https://pwai.dev/inforegs-web/",
+      "capturedAt": "2026-11-28T00:19:19.349Z",
+      "deployedRevision": "4c45592abb41b4d01076d4175140bdce58923595",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "scrollY": 0,
+      "tool": "cua_repl in-app browser",
+      "reviewed": true
+    }
+  },
+  {
     "repositoryId": 1462912169,
     "repository": "pete-wai/li-saas",
     "slug": "li-saas",

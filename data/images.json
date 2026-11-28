@@ -209,6 +209,48 @@
       }
     ]
   },
+  "inforegs-web": {
+    "cover": [
+      {
+        "path": "assets/images/inforegs-web-cover-6df192464b29-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 12688
+      },
+      {
+        "path": "assets/images/inforegs-web-cover-6df192464b29-720.webp",
+        "width": 720,
+        "height": 480,
+        "bytes": 23834
+      },
+      {
+        "path": "assets/images/inforegs-web-cover-6df192464b29-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 28412
+      },
+      {
+        "path": "assets/images/inforegs-web-cover-6df192464b29-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 60764
+      }
+    ],
+    "screen": [
+      {
+        "path": "assets/images/inforegs-web-screen-08123b468a4c-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 4520
+      },
+      {
+        "path": "assets/images/inforegs-web-screen-08123b468a4c-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 12778
+      }
+    ]
+  },
   "li-saas": {
     "cover": [
       {
