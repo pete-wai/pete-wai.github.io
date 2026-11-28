@@ -238,16 +238,16 @@
     ],
     "screen": [
       {
-        "path": "assets/images/inforegs-web-screen-08123b468a4c-320.webp",
+        "path": "assets/images/inforegs-web-screen-1dd86aa2d000-320.webp",
         "width": 320,
         "height": 200,
-        "bytes": 4520
+        "bytes": 6916
       },
       {
-        "path": "assets/images/inforegs-web-screen-08123b468a4c-640.webp",
+        "path": "assets/images/inforegs-web-screen-1dd86aa2d000-640.webp",
         "width": 640,
         "height": 400,
-        "bytes": 12778
+        "bytes": 26528
       }
     ]
   },
