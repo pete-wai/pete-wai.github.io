@@ -55,10 +55,10 @@
       "repository": "pete-wai/fr-rules",
       "slug": "fr-rules",
       "url": "https://pwai.dev/fr-rules/",
-      "deploymentId": 8152681165,
-      "deployedRevision": "54b94ff402b0aa3d8c30a6394e6c8ab68c563bb4",
-      "publishedAt": "2026-11-29T22:48:11Z",
-      "evidenceUrl": "https://api.github.com/repos/pete-wai/fr-rules/deployments/8152681165/statuses"
+      "deploymentId": 8152719798,
+      "deployedRevision": "1b479dcac26fae5461eb4c65a48b942151e8461d",
+      "publishedAt": "2026-11-29T22:51:21Z",
+      "evidenceUrl": "https://api.github.com/repos/pete-wai/fr-rules/deployments/8152719798/statuses"
     },
     {
       "repositoryId": 1474993494,
