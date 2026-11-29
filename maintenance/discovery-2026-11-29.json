@@ -11,16 +11,6 @@
       "evidenceUrl": "https://api.github.com/repos/pete-wai/change/deployments/7639043077/statuses"
     },
     {
-      "repositoryId": 1477118302,
-      "repository": "pete-wai/class-a",
-      "slug": "class-a",
-      "url": "https://pwai.dev/class-a/",
-      "deploymentId": 8152585388,
-      "deployedRevision": "7f7cbed882e1599478314ec1a0e3d3040c3cdcba",
-      "publishedAt": "2026-11-29T22:40:09Z",
-      "evidenceUrl": "https://api.github.com/repos/pete-wai/class-a/deployments/8152585388/statuses"
-    },
-    {
       "repositoryId": 1413232986,
       "repository": "pete-wai/fedramp-a130",
       "slug": "fedramp-a130",
@@ -59,6 +49,16 @@
       "deployedRevision": "ed73784f19030c319b4be0033162ecc657e69cd3",
       "publishedAt": "2026-11-27T22:22:39Z",
       "evidenceUrl": "https://api.github.com/repos/pete-wai/fr-explorer/deployments/8120421242/statuses"
+    },
+    {
+      "repositoryId": 1477118302,
+      "repository": "pete-wai/fr-rules",
+      "slug": "fr-rules",
+      "url": "https://pwai.dev/fr-rules/",
+      "deploymentId": 8152681165,
+      "deployedRevision": "54b94ff402b0aa3d8c30a6394e6c8ab68c563bb4",
+      "publishedAt": "2026-11-29T22:48:11Z",
+      "evidenceUrl": "https://api.github.com/repos/pete-wai/fr-rules/deployments/8152681165/statuses"
     },
     {
       "repositoryId": 1474993494,

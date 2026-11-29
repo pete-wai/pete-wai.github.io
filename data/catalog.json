@@ -27,33 +27,6 @@
     }
   },
   {
-    "repositoryId": 1477118302,
-    "repository": "pete-wai/class-a",
-    "slug": "class-a",
-    "url": "https://pwai.dev/class-a/",
-    "deploymentId": 8152585388,
-    "deployedRevision": "7f7cbed882e1599478314ec1a0e3d3040c3cdcba",
-    "publishedAt": "2026-11-29T22:40:09Z",
-    "evidenceUrl": "https://api.github.com/repos/pete-wai/class-a/deployments/8152585388/statuses",
-    "title": "Class A Rules",
-    "type": "Research",
-    "description": "Read the FedRAMP 20x Class A rules and filter them by affected party, rule force, or wording.",
-    "illustration": "sources/illustrations/class-a.png",
-    "screenshot": {
-      "path": "sources/screenshots/class-a.jpg",
-      "url": "https://pwai.dev/class-a/",
-      "capturedAt": "2026-11-29T22:40:50.053Z",
-      "deployedRevision": "7f7cbed882e1599478314ec1a0e3d3040c3cdcba",
-      "width": 1280,
-      "height": 800,
-      "deviceScaleFactor": 1,
-      "colorScheme": "light",
-      "scrollY": 0,
-      "tool": "Codex in-app browser",
-      "reviewed": true
-    }
-  },
-  {
     "repositoryId": 1413232986,
     "repository": "pete-wai/fedramp-a130",
     "slug": "fedramp-a130",
@@ -158,6 +131,33 @@
       "deviceScaleFactor": 1,
       "colorScheme": "light",
       "scrollY": 0,
+      "reviewed": true
+    }
+  },
+  {
+    "repositoryId": 1477118302,
+    "repository": "pete-wai/fr-rules",
+    "slug": "fr-rules",
+    "url": "https://pwai.dev/fr-rules/",
+    "deploymentId": 8152681165,
+    "deployedRevision": "54b94ff402b0aa3d8c30a6394e6c8ab68c563bb4",
+    "publishedAt": "2026-11-29T22:48:11Z",
+    "evidenceUrl": "https://api.github.com/repos/pete-wai/fr-rules/deployments/8152681165/statuses",
+    "title": "FR Rules",
+    "type": "Research",
+    "description": "Browse FedRAMP 20x and Rev5 rules by class, affected party, and rule force, with source notes beside each requirement.",
+    "illustration": "sources/illustrations/fr-rules.png",
+    "screenshot": {
+      "path": "sources/screenshots/fr-rules.jpg",
+      "url": "https://pwai.dev/fr-rules/",
+      "capturedAt": "2026-11-29T22:48:21.589Z",
+      "deployedRevision": "54b94ff402b0aa3d8c30a6394e6c8ab68c563bb4",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "scrollY": 0,
+      "tool": "Codex in-app browser",
       "reviewed": true
     }
   },
