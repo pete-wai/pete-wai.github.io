@@ -27,6 +27,33 @@
     }
   },
   {
+    "repositoryId": 1477153911,
+    "repository": "pete-wai/class-a-audit",
+    "slug": "class-a-audit",
+    "url": "https://pwai.dev/class-a-audit/",
+    "deploymentId": 8153471011,
+    "deployedRevision": "a61ee2de29ee26352fb061b476860e30d9575304",
+    "publishedAt": "2026-11-29T23:54:07Z",
+    "evidenceUrl": "https://api.github.com/repos/pete-wai/class-a-audit/deployments/8153471011/statuses",
+    "title": "FedRAMP 20x Class A Rules Audit",
+    "type": "Research",
+    "description": "A rule-by-rule review of a simulated first FedRAMP submission, with proposed corrections, paired effort estimates, and links to the audited rules.",
+    "illustration": "sources/illustrations/class-a-audit.png",
+    "screenshot": {
+      "colorScheme": "light",
+      "deviceScaleFactor": 1,
+      "height": 800,
+      "scrollY": 0,
+      "url": "https://pwai.dev/class-a-audit/",
+      "width": 1280,
+      "reviewed": true,
+      "deployedRevision": "a61ee2de29ee26352fb061b476860e30d9575304",
+      "capturedAt": "2026-11-29T23:54:30.201Z",
+      "path": "sources/screenshots/class-a-audit.jpg",
+      "tool": "cua_repl in-app browser"
+    }
+  },
+  {
     "repositoryId": 1413232986,
     "repository": "pete-wai/fedramp-a130",
     "slug": "fedramp-a130",

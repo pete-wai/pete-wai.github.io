@@ -13,7 +13,8 @@
     "fedramp-conmon-history": "A paper strip of historical monitoring records unrolling through a vintage desktop scanner, with a small stack of archive sheets and a narrow terracotta ribbon marking the passage of time. Muted teal and ochre, composed toward the left.",
     "fr-explorer": "A small exploded architectural model of four nested paper terraces lifted apart to reveal branching routes through the layers, with a single amber marker on one route. Deep indigo, muted teal and ochre, grouped toward the left.",
     "inforegs-web": "A book of statutes opened on the left, its layered forest-green and ochre paper bookmarks branching into a small stack of technical reference sheets. Keep the lower-right corner quiet.",
-    "fr-rules": "A charcoal tabbed index divider standing between neatly fanned rule sheets, rust red paper tabs and muted teal shadows on a quiet reading desk."
+    "fr-rules": "A charcoal tabbed index divider standing between neatly fanned rule sheets, rust red paper tabs and muted teal shadows on a quiet reading desk.",
+    "class-a-audit": "A pair of offset translucent tracing sheets over a folded technical folio, aligned by two small registration crosses and held by a brass paper clip; muted teal and burnt orange, with one misaligned cutout exposing a missing layer."
   },
   "mode": "built-in image_gen",
   "references": [],

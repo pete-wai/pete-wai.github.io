@@ -41,6 +41,48 @@
       }
     ]
   },
+  "class-a-audit": {
+    "cover": [
+      {
+        "path": "assets/images/class-a-audit-cover-490a610b4775-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 8500
+      },
+      {
+        "path": "assets/images/class-a-audit-cover-490a610b4775-720.webp",
+        "width": 720,
+        "height": 480,
+        "bytes": 19932
+      },
+      {
+        "path": "assets/images/class-a-audit-cover-490a610b4775-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 25760
+      },
+      {
+        "path": "assets/images/class-a-audit-cover-490a610b4775-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 75724
+      }
+    ],
+    "screen": [
+      {
+        "path": "assets/images/class-a-audit-screen-7760016da99f-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 4220
+      },
+      {
+        "path": "assets/images/class-a-audit-screen-7760016da99f-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 11844
+      }
+    ]
+  },
   "fedramp-a130": {
     "cover": [
       {
