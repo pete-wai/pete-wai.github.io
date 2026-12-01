@@ -280,16 +280,16 @@
     ],
     "screen": [
       {
-        "path": "assets/images/fr-rules-screen-9802f9000a82-320.webp",
+        "path": "assets/images/fr-rules-screen-afea0e5c0757-320.webp",
         "width": 320,
         "height": 200,
-        "bytes": 4496
+        "bytes": 4812
       },
       {
-        "path": "assets/images/fr-rules-screen-9802f9000a82-640.webp",
+        "path": "assets/images/fr-rules-screen-afea0e5c0757-640.webp",
         "width": 640,
         "height": 400,
-        "bytes": 12400
+        "bytes": 14396
       }
     ]
   },
