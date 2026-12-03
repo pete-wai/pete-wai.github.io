@@ -1,0 +1,15 @@
+{
+  "projects": [
+    {
+      "repositoryId": 1477153911,
+      "repository": "pete-wai/class-a-audit",
+      "slug": "class-a-audit",
+      "url": "https://pwai.dev/class-a-audit/",
+      "deploymentId": 8255593709,
+      "deployedRevision": "590cedb8492bb1c437076f8a92f679a6e4ee752c",
+      "publishedAt": "2026-12-03T12:16:06Z",
+      "evidenceUrl": "https://api.github.com/repos/pete-wai/class-a-audit/deployments/8255593709/statuses"
+    }
+  ],
+  "issues": []
+}

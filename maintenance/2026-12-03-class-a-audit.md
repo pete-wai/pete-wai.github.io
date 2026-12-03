@@ -1,0 +1,7 @@
+# December Class A rules audit
+
+Replaced the earlier audit with a review of the 20x Class A export from FedRAMP/rules at eb4b502feda7897f9027f0917c83646791d2b64b. The two export runs produced identical JSON. The report covers 71 provider rules and 46 indicators. It publishes 14 findings and 23 questions from an independent GPT-6.2 Astra provider read. The deployed audit revision is 590cedb8492bb1c437076f8a92f679a6e4ee752c. The live report HTML, register, provider review, CSS and source JSON matched the local files. [Audit deployment](https://github.com/pete-wai/class-a-audit/actions/runs/47103865331)
+
+The catalog retains the original illustration. The in-app browser captured the live homepage at 12:16:29 UTC at 1280 × 800, device scale 1, light preference, reduced motion and scroll position zero. The report uses a dark hero. The deployment status and capture time are recorded with the catalog entry.
+
+Two image and HTML builds matched by SHA-256. The discovery check, five regression tests, live link checks, and whitespace check passed. All 13 cards appeared in chronological order. In-app browser checks covered 360, 390, 768 and 1440 pixels in light and dark, full-list image loading, forward and reverse keyboard navigation, skip-link activation, 200% text at 360 pixels and rendering without JavaScript. The catalog preview scored 100 for mobile Lighthouse performance and 100 for accessibility with zero measured layout shift.
