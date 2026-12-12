@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <style>
+    svg { color:#282521; --paper:#fbf7ee; --rust:#c34a27 }
+    @media (prefers-color-scheme:dark) { svg { color:#f6ebd7; --paper:#24221f; --rust:#fa8055 } }
+  </style>
+  <g fill="var(--paper)" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="currentColor" d="m49 11 68 17-5 22-36 66-62-20Q3 92 9 78L42 17q3-6 7-6Z"/>
+    <path d="m75 91 40-62-5 17-36 65-56-18q-9-3-5-12 2-5 8-4Z"/>
+    <path d="m74 110 1-19 41-62q-6 6-5 17Z"/>
+    <path d="m18 84 50 16m-48-10 44 14m14-5 28-48" fill="none" stroke-width="1.5"/>
+    <path d="m10 77 32-60q3-7 10-5l65 16-40 67-56-17q-6-2-11 2Z"/>
+    <path fill="currentColor" d="m10 79 32-62q3-7 10-5l5 1-35 65q-8-3-12 1Z"/>
+    <path stroke="var(--paper)" d="m38 30 5 1m-8 4 5 1M19 65l5 1m-8 4 5 1" stroke-width="2"/>
+    <path d="m61 20 46 12-34 55-43-13Z" stroke-width="1.6"/>
+    <path fill="currentColor" stroke="none" d="m78 30-5 16 15-6-13 10 9 7-14-2-12 18 5-17-16 6 14-11-10-7 15 2Z"/>
+    <path stroke-width="1.7" fill="none" d="M54 47c5-8 14-12 20-10s8 10 3 18-13 12-20 10-8-10-3-18Z"/>
+    <path fill="var(--rust)" stroke-width="1.9" d="m39 84 16 5-7 28-6-10-12 5Z"/>
+  </g>
+</svg>

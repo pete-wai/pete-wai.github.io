@@ -1,0 +1,26 @@
+{
+  "fr-lookback": {
+    "path": "assets/images/fr-lookback-b8ff16fa29af.svg",
+    "width": 112,
+    "height": 112,
+    "bytes": 1259
+  },
+  "fr-rules": {
+    "path": "assets/images/fr-rules-a1886bdf4187.svg",
+    "width": 112,
+    "height": 112,
+    "bytes": 1256
+  },
+  "inforegs-web": {
+    "path": "assets/images/inforegs-web-384880a28a0e.svg",
+    "width": 112,
+    "height": 112,
+    "bytes": 1529
+  },
+  "pdftoweb": {
+    "path": "assets/images/pdftoweb-e1c608124361.svg",
+    "width": 112,
+    "height": 112,
+    "bytes": 1333
+  }
+}

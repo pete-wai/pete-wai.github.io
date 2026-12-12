@@ -1,0 +1,14 @@
+{
+  "mode": "Original hand-authored SVG",
+  "shared": "Square editorial ink drawing on a transparent canvas. Bold angled forms, crisp silhouettes, restrained line work and one rust focal point. Use the paper color for negative space. Draw at 128 units, review at 64 and 112 CSS pixels in both themes. No embedded fonts, text, external resources or scripts.",
+  "palette": {
+    "light": ["#282521", "#fbf7ee", "#c34a27"],
+    "dark": ["#f6ebd7", "#24221f", "#fa8055"]
+  },
+  "subjects": {
+    "fr-lookback": "A file box filled with archival folders and a rust quotation slip.",
+    "fr-rules": "A clothbound reference book with a compass rose and a rust ribbon bookmark.",
+    "inforegs-web": "Three folded documents in orbit, linked through one rust junction.",
+    "pdftoweb": "A printed page becoming a browser window with a rust title bar and an oversized cursor."
+  }
+}

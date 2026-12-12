@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <style>
+    svg { color:#282521; --paper:#fbf7ee; --rust:#c34a27 }
+    @media (prefers-color-scheme:dark) { svg { color:#f6ebd7; --paper:#24221f; --rust:#fa8055 } }
+  </style>
+  <g stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="var(--paper)">
+    <circle cx="64" cy="67" r="46" fill="none" stroke-dasharray="2 6" stroke-width="1.9"/>
+    <path d="M64 40v26L38 87m26-21 27 18" stroke-width="4"/>
+    <g transform="rotate(6 64 27)">
+      <path fill="currentColor" d="M47 11h25l11 11v27H47Z"/>
+      <path d="M43 7h26l10 10v28H43Z"/>
+      <path d="M69 7v11h10M50 20h11m-11 7h21m-21 7h15" stroke-width="2.2"/>
+    </g>
+    <g transform="rotate(-12 26 92)">
+      <path fill="currentColor" d="M12 75h26l10 10v27H12Z"/>
+      <path d="M8 71h26l10 10v27H8Z"/>
+      <path d="M34 71v11h10m-28 2h10m-10 7h20m-20 7h14" stroke-width="2.2"/>
+    </g>
+    <g transform="rotate(12 100 92)">
+      <path fill="currentColor" d="M85 75h26l10 10v27H85Z"/>
+      <path d="M81 71h26l10 10v27H81Z"/>
+      <path d="M107 71v11h10m-28 2h10m-10 7h20m-20 7h14" stroke-width="2.2"/>
+    </g>
+    <circle cx="64" cy="66" r="13" fill="var(--rust)" stroke="var(--paper)" stroke-width="2"/>
+    <circle cx="64" cy="66" r="4" stroke="none"/>
+    <g fill="currentColor" stroke="none">
+      <path d="M22 32q1 11 10 11-9 1-10 11-1-10-10-11 9 0 10-11Z"/>
+      <circle cx="105" cy="46" r="4"/><circle cx="64" cy="113" r="4"/>
+    </g>
+  </g>
+</svg>

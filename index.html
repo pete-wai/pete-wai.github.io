@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Pete Wai’s independent research projects on federal information policy, cloud security and public records.">
+<link rel="canonical" href="https://pwai.dev/">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf7ee">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#24221f">
+<title>Research projects by Pete Wai · pwai.dev</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: #fbf7ee;
+  --ink: #282521;
+  --body: #48443d;
+  --muted: #665f56;
+  --line: #d7cfc0;
+  --accent: #a63816;
+  --serif: Georgia, "Times New Roman", serif;
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #24221f;
+    --ink: #f6ebd7;
+    --body: #e1d9ca;
+    --muted: #c4bba9;
+    --line: #534e45;
+    --accent: #fa8055;
+  }
+}
+* { box-sizing: border-box }
+body { width: min(920px, 100% - 80px); margin: auto; overflow-wrap: anywhere }
+a { color: inherit; text-decoration: none; text-underline-offset: .2em }
+a:hover, a:focus-visible { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px }
+.skip { position: absolute; top: 8px; padding: 12px; background: var(--paper); transform: translateY(-150%); z-index: 1 }
+.skip:focus { transform: none }
+header, header a, footer a { display: flex; align-items: center; min-height: 44px }
+header { flex-wrap: wrap; gap: 4px 20px; padding: 17px 0; border-bottom: 1px solid var(--ink) }
+.brand { gap: 10px; font-size: 1.42rem; letter-spacing: -.055em; font-weight: 720 }
+.author { color: var(--muted); padding-left: 20px; border-left: 1px solid var(--line); font-size: .95rem }
+.github { margin-left: auto; gap: 6px; font-weight: 550; font-size: .92rem }
+.arrow { width: 20px; fill: none; stroke: currentColor; stroke-width: 2; color: var(--accent) }
+.github .arrow { width: 14px }
+h1, h2 { font-family: var(--serif); font-weight: 400; margin: 0 }
+h1 { margin-block: 36px 18px; font-size: clamp(2.2rem, 6vw, 4.1rem); line-height: 1.06; letter-spacing: -.05em }
+aside { max-width: 86ch; padding-left: 16px; border-left: 3px solid var(--accent); color: var(--body); font-size: .92rem; line-height: 1.55 }
+ol { margin: 32px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--ink) }
+li { border-bottom: 1px solid var(--line) }
+.project {
+  position: relative; display: grid; align-content: center;
+  grid-template-columns: 112px 1fr auto 20px;
+  grid-template-areas: "art title date arrow" "art summary summary .";
+  gap: 8px 24px; padding: 24px 0;
+}
+.project img { grid-area: art; align-self: center; width: 100%; height: auto }
+h2 { grid-area: title; align-self: center; font-size: clamp(1.55rem, 3vw, 2rem); line-height: 1.12; letter-spacing: -.035em; text-wrap: balance }
+h2 a::after { content: ""; position: absolute; inset: 0 }
+.project:focus-within { outline: 3px solid var(--accent); outline-offset: 4px }
+h2 a:focus-visible { outline: none }
+.project p { grid-area: summary; max-width: 66ch; margin: 0; color: var(--body); line-height: 1.55; text-wrap: pretty }
+time { grid-area: date; align-self: center; font-size: .86rem; font-variant-numeric: tabular-nums; color: var(--muted) }
+.project .arrow { grid-area: arrow; align-self: center }
+footer { padding-block: 10px 24px; color: var(--muted); font-size: .875rem }
+footer a { width: fit-content }
+@media (max-width: 820px) {
+  body { width: calc(100% - 40px) }
+  header { gap: 3px 12px; padding: 9px 0 }
+  .brand { gap: 7px; font-size: 1.18rem }
+  .brand img { width: 22px; height: 22px }
+  .author { padding-left: 12px; font-size: .85rem }
+  .github { font-size: .86rem }
+  h1 { margin-block: 24px 14px; font-size: clamp(2.15rem, 10vw, 3.1rem) }
+  aside { font-size: .875rem; padding-left: 12px; line-height: 1.5 }
+  ol { margin-top: 24px }
+  .project {
+    grid-template-columns: 64px 1fr 17px;
+    grid-template-areas: "art title arrow" "art date ." "summary summary summary";
+    gap: 5px 14px; padding: 20px 0;
+  }
+  h2 { align-self: end; font-size: 1.55rem }
+  .project .arrow { width: 17px }
+  time { align-self: start; font-size: .82rem }
+  .project p { margin-top: 5px }
+}
+/* Give the title the full line on narrow screens and with enlarged text. */
+#projects { container-type: inline-size }
+@container (width < 19rem) {
+  .project { grid-template-areas: "art date arrow" "title title title" "summary summary summary"; gap: 8px 12px }
+  time { align-self: center }
+  .project p { margin: 0 }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<header>
+  <a class="brand" href="/" aria-label="pwai.dev home"><img width="28" height="28" alt="" src="/assets/favicon.svg">pwai.dev</a>
+  <span class="author">Pete Wai</span>
+  <a class="github" href="https://github.com/pete-wai">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+</header>
+<main>
+  <h1>Research projects</h1>
+  <aside aria-label="About these sites">All sites in this collection are entirely AI-generated personal experiments, prototypes, or research projects. They are unofficial and do not represent any organization or government agency. Verify information against original sources.</aside>
+  <ol id="projects" role="list" aria-label="Projects, newest first" tabindex="-1">
+<li data-project="fr-lookback">
+  <article class="project">
+    <img src="/assets/images/fr-lookback-b8ff16fa29af.svg" width="112" height="112" alt="" loading="eager" fetchpriority="high" decoding="async">
+    <h2><a href="https://pwai.dev/fr-lookback/">What people wanted FedRAMP to change</a></h2>
+    <p>Read 62 dated statements about FedRAMP from 2010 through 2023, with the changes speakers sought and links to hearings, audits and firsthand accounts.</p>
+    <time datetime="2026-12-12T18:52:09Z">Dec 12, 2026</time>
+    <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
+  </article>
+</li>
+<li data-project="fr-rules">
+  <article class="project">
+    <img src="/assets/images/fr-rules-a1886bdf4187.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
+    <h2><a href="https://pwai.dev/fr-rules/">FR Rules</a></h2>
+    <p>Browse FedRAMP 20x and Rev5 rules by class, affected party, and rule force, with source notes beside each requirement.</p>
+    <time datetime="2026-12-01T20:27:22Z">Dec 1, 2026</time>
+    <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
+  </article>
+</li>
+<li data-project="inforegs-web">
+  <article class="project">
+    <img src="/assets/images/inforegs-web-384880a28a0e.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
+    <h2><a href="https://pwai.dev/inforegs-web/">InfoRegs</a></h2>
+    <p>Explore federal information system requirements through linked laws, policies, standards, and source passages.</p>
+    <time datetime="2026-11-28T01:58:08Z">Nov 27, 2026</time>
+    <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
+  </article>
+</li>
+<li data-project="pdftoweb">
+  <article class="project">
+    <img src="/assets/images/pdftoweb-e1c608124361.svg" width="112" height="112" alt="" loading="lazy" decoding="async">
+    <h2><a href="https://pwai.dev/pdftoweb/">PDFtoWeb</a></h2>
+    <p>Public reports converted into readable web editions, with searchable text, tables, footnotes, and original PDFs.</p>
+    <time datetime="2026-11-28T01:54:12Z">Nov 27, 2026</time>
+    <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg>
+  </article>
+</li>
+  </ol>
+</main>
+<footer><a href="https://github.com/pete-wai/pete-wai.github.io">Catalog source</a></footer>
+</body>
+</html>
