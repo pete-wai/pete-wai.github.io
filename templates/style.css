@@ -38,7 +38,9 @@ header { flex-wrap: wrap; gap: 4px 20px; padding: 17px 0; border-bottom: 1px sol
 h1, h2 { font-family: var(--serif); font-weight: 400; margin: 0 }
 h1 { margin-block: 36px 18px; font-size: clamp(2.2rem, 6vw, 4.1rem); line-height: 1.06; letter-spacing: -.05em }
 aside { max-width: 86ch; padding-left: 16px; border-left: 3px solid var(--accent); color: var(--body); font-size: .92rem; line-height: 1.55 }
-ol { margin: 32px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--ink) }
+.archive { display: flex; align-items: center; gap: .5rem; width: fit-content; min-height: 44px; margin: 12px 0; color: var(--accent); font-weight: 600 }
+.archive span { font-size: 1.25em }
+ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ink) }
 li { border-bottom: 1px solid var(--line) }
 .project {
   position: relative; display: grid; align-content: center;
@@ -65,7 +67,7 @@ footer a { width: fit-content }
   .github { font-size: .86rem }
   h1 { margin-block: 24px 14px; font-size: clamp(2.15rem, 10vw, 3.1rem) }
   aside { font-size: .875rem; padding-left: 12px; line-height: 1.5 }
-  ol { margin-top: 24px }
+  .archive { margin: 8px 0; font-size: .9rem }
   .project {
     grid-template-columns: 64px 1fr 17px;
     grid-template-areas: "art title arrow" "art date ." "summary summary summary";
