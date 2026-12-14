@@ -106,10 +106,10 @@ th:last-child, td:last-child { padding-right: 0 }
     <p>Publication periods overlap. 18F continued automated updates after GSA began publishing. FedRAMP published its first export on April 14, 2026, and <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/d672c679945cb0a84c047729f88c0a8579587a1b">GSA retired its repository on May 19, 2026</a>.</p>
   </section>
   <h2>How the counts work</h2>
-  <p>Each service has one package ID. Status counts add up to the total. Impact counts cover only authorized services.</p>
+  <p>Each service has one package ID. Status counts add up to the total. Impact and class counts cover only authorized or certified services.</p>
   <p>“Commit” opens the last repository commit before the cutoff. When an earlier commit last changed the JSON, “File change” opens that commit.</p>
   <p>The six 2020–2022 snapshots come from <a href="https://github.com/18F/fedramp-data/tree/master">18F’s <code>master</code> branch</a>. Each final commit followed the JSON update by a few seconds and left the file unchanged. These files list services under <code>Providers</code>. “Compliant” counts as authorized. The April 2020 LI-SaaS count includes two services still pursuing Moderate authorization.</p>
-  <p>From April 2023 onward, counts use <code>Products</code>. The October 2026 snapshot uses <a href="{{readme}}">FedRAMP’s legacy export</a>. Its separate status log also includes services outside that export.</p>
+  <p>From April 2023 onward, counts use <code>Products</code>. The October 2026 snapshot uses only the Marketplace <code>data.json</code> file. The CSV reports classes for that date and the original impact levels for earlier dates.</p>
   <p>Unofficial, AI-generated historical summary. Check the linked records for the original data.</p>
 </footer>
 </body>

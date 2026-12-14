@@ -99,16 +99,15 @@ th:last-child, td:last-child { padding-right: 0 }
     </div>
   </div>
   <dl>
-    <dt>Status</dt><dd><span><b>533</b> authorized</span>, <span><b>68</b> ready</span>, <span><b>13</b> in process with FedRAMP</span>, <span><b>48</b> in process with agencies</span></dd>
-    <dt>Authorized by impact</dt><dd><span><b>44</b> LI-SaaS</span>, <span><b>8</b> Low</span>, <span><b>359</b> Moderate</span>, <span><b>94</b> High</span>, <span><b>14</b> at 20x Low</span>, <span><b>14</b> at 20x Moderate</span></dd>
+    <dt>Status</dt><dd><span><b>533</b> certified (authorized)</span>, <span><b>68</b> ready</span>, <span><b>13</b> in process with FedRAMP</span>, <span><b>48</b> in process with agencies</span></dd>
+    <dt>Certified by class</dt><dd><span><b>66</b> Class B (Low)</span>, <span><b>373</b> Class C (Moderate)</span>, <span><b>94</b> Class D (High)</span></dd>
   </dl>
   <details>
-    <summary>Certification classes in the separate status log</summary>
-    <p>The log covers a different set of services. These counts use each product ID’s last transition before October 1. They overlap with the listings above and should be read separately.</p>
-    <p><b>499 Authorized</b> · <span><b>63</b> Class B</span>, <span><b>346</b> Class C</span>, <span><b>90</b> Class D</span></p>
-    <p><b>43 FedRAMP Certified</b> · <span><b>3</b> Class A</span>, <span><b>4</b> Class B</span>, <span><b>27</b> Class C</span>, <span><b>6</b> Class D</span>, <span><b>3</b> unclassified</span></p>
-    <p>Three certified records have no usable class. Two say “Unknown” and one says “Government Community Cloud.”</p>
-    <p><a href="https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/011828d4dc148f7921f23081abab88ab060976bf/fedramp-status-changelog.json">Status log JSON</a> · <a href="https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/011828d4dc148f7921f23081abab88ab060976bf/fedramp-frc-cso-pkg.json">Package JSON</a></p>
+    <summary>How the impact levels map to classes</summary>
+    <p>The Marketplace file lists 533 services as “FedRAMP Authorized.” Each counts once as certified. This summary groups the file’s impact levels into classes.</p>
+    <p><b>Class B</b> includes 44 LI-SaaS, 8 Low and 14 at 20x Low.</p>
+    <p><b>Class C</b> includes 359 Moderate and 14 at 20x Moderate.</p>
+    <p><b>Class D</b> includes 94 High.</p>
   </details>
 </article>
 <article>
@@ -317,10 +316,10 @@ th:last-child, td:last-child { padding-right: 0 }
     <p>Publication periods overlap. 18F continued automated updates after GSA began publishing. FedRAMP published its first export on April 14, 2026, and <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/d672c679945cb0a84c047729f88c0a8579587a1b">GSA retired its repository on May 19, 2026</a>.</p>
   </section>
   <h2>How the counts work</h2>
-  <p>Each service has one package ID. Status counts add up to the total. Impact counts cover only authorized services.</p>
+  <p>Each service has one package ID. Status counts add up to the total. Impact and class counts cover only authorized or certified services.</p>
   <p>“Commit” opens the last repository commit before the cutoff. When an earlier commit last changed the JSON, “File change” opens that commit.</p>
   <p>The six 2020–2022 snapshots come from <a href="https://github.com/18F/fedramp-data/tree/master">18F’s <code>master</code> branch</a>. Each final commit followed the JSON update by a few seconds and left the file unchanged. These files list services under <code>Providers</code>. “Compliant” counts as authorized. The April 2020 LI-SaaS count includes two services still pursuing Moderate authorization.</p>
-  <p>From April 2023 onward, counts use <code>Products</code>. The October 2026 snapshot uses <a href="https://github.com/FedRAMP/marketplace-fedramp-gov-data/blob/011828d4dc148f7921f23081abab88ab060976bf/README.md">FedRAMP’s legacy export</a>. Its separate status log also includes services outside that export.</p>
+  <p>From April 2023 onward, counts use <code>Products</code>. The October 2026 snapshot uses only the Marketplace <code>data.json</code> file. The CSV reports classes for that date and the original impact levels for earlier dates.</p>
   <p>Unofficial, AI-generated historical summary. Check the linked records for the original data.</p>
 </footer>
 </body>

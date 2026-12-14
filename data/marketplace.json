@@ -6,11 +6,7 @@
     "commit": "011828d4dc148f7921f23081abab88ab060976bf",
     "committedAt": "2026-09-30T19:59:33Z",
     "fileCommit": "fc9a0a63ba99e08282aaebd1f857d0f6c7dd6731",
-    "blob": "5375e1f45da0c23a4d81f577384285c31f723552",
-    "extra": {
-      "fedramp-status-changelog.json": "da205922ceb41d8c50ff52a8e5e99b90e73ad139",
-      "fedramp-frc-cso-pkg.json": "ffd9d603fd6253ce6913470c77ed664b226b34e1"
-    }
+    "blob": "5375e1f45da0c23a4d81f577384285c31f723552"
   },
   {
     "date": "2026-04-01",

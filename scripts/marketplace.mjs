@@ -11,20 +11,22 @@ const offline = 'output/' + site;
 await mkdir(offline + '/json', { recursive: true });
 await mkdir(site, { recursive: true });
 
-const raw = (r, path) => `https://raw.githubusercontent.com/${r.repo}/${r.commit}/${path}`;
+const raw = r => `https://raw.githubusercontent.com/${r.repo}/${r.commit}/${r.path}`;
 const commit = (r, sha) => `https://github.com/${r.repo}/commit/${sha}`;
 const dateLabel = date => new Date(date).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
 const dates = Array.from({ length: 7 }, (_, i) => [`${2026-i}-10-01`, `${2026-i}-04-01`]).flat();
 assert.deepEqual(records.map(r => r.date), dates);
 
-async function source(r, path, blob, name) {
+async function source(r, name) {
+  assert(['data/data.json', 'data.json'].includes(r.path));
+  const { path, blob } = r;
   const file = offline + '/json/' + name;
   let bytes;
   try {
     bytes = await readFile(file);
   } catch (err) {
     if (err.code !== 'ENOENT') throw err;
-    const response = await fetch(raw(r, path));
+    const response = await fetch(raw(r));
     assert(response.ok, `${path} returned ${response.status}`);
     bytes = Buffer.from(await response.arrayBuffer());
   }
@@ -62,27 +64,21 @@ function summarize(data) {
   return { total: ids.size, status, impact };
 }
 
-// The newer status log has a different population from the legacy listing.
-function classBreakdown(events, cutoff) {
-  const latest = new Map();
-  events.sort((a, b) => Date.parse(a.transition_date) - Date.parse(b.transition_date)
-    || Date.parse(a.recorded_date) - Date.parse(b.recorded_date));
-  for (const event of events) {
-    assert(event.product_id && Number.isFinite(Date.parse(event.transition_date)));
-    if (Date.parse(event.transition_date) >= Date.parse(cutoff)) continue;
-    const prev = latest.get(event.product_id);
-    if (prev && prev.transition_date === event.transition_date && prev.recorded_date === event.recorded_date) {
-      assert.equal(prev.to_status, event.from_status, 'Ambiguous simultaneous transitions');
-    }
-    latest.set(event.product_id, event);
+// Only the October 2026 report groups impact labels into classes.
+// Each impact contributes to exactly one class and one CSV column.
+const classes = {
+  'Class B (Low)': ['LI-SaaS', 'Low', '20x Low'],
+  'Class C (Moderate)': ['Moderate', '20x Moderate'],
+  'Class D (High)': ['High']
+};
+assert.deepEqual(Object.values(classes).flat().sort(), [...impacts].sort());
+function byClass(impact) {
+  const result = {};
+  for (const [label, levels] of Object.entries(classes)) {
+    result[label] = levels.reduce((count, level) => count + impact[level], 0);
   }
-  return ['Authorized', 'FedRAMP Certified'].map(label => {
-    const counts = { 'Class A': 0, 'Class B': 0, 'Class C': 0, 'Class D': 0, 'unclassified': 0 };
-    for (const e of latest.values()) {
-      if (e.to_status === label) counts[Object.hasOwn(counts, e.cert_class) ? e.cert_class : 'unclassified']++;
-    }
-    return `<p><b>${sum(counts)} ${label}</b> · ${list(counts)}</p>`;
-  }).join('\n    ');
+  assert.equal(sum(result), sum(impact));
+  return result;
 }
 
 function list(counts, lowercase = false) {
@@ -95,39 +91,34 @@ function list(counts, lowercase = false) {
   }).join(', ');
 }
 
-const csv = [['date', 'services', ...statuses, ...impacts.map(k => 'Authorized ' + k),
+const csv = [['date', 'services', 'Authorized or certified', ...statuses.slice(1),
+  ...impacts.map(k => 'Authorized ' + k), ...Object.keys(classes),
   'committed_at_utc', 'commit', 'json_commit', 'json', 'git_blob']];
 const rows = [];
 const localLinks = new Map();
 for (const r of records) {
   assert(Date.parse(r.committedAt) < Date.parse(r.date));
   const filename = r.date + '.json';
-  const data = await source(r, r.path, r.blob, filename);
+  const data = await source(r, filename);
   const { total, status, impact } = summarize(data);
-  const url = raw(r, r.path);
+  const url = raw(r);
   localLinks.set(url, 'json/' + filename);
-  csv.push([r.date, total, ...Object.values(status), ...Object.values(impact),
+  const october = r.date === '2026-10-01';
+  const breakdown = october ? byClass(impact) : impact;
+  const { Authorized, ...otherStatuses } = status;
+  const displayStatus = october ? { 'Certified (authorized)': Authorized, ...otherStatuses } : status;
+  csv.push([r.date, total, ...Object.values(status),
+    ...[...impacts, ...Object.keys(classes)].map(label => breakdown[label] ?? ''),
     r.committedAt, commit(r, r.commit), commit(r, r.fileCommit), url, r.blob]);
 
-  let extra = '';
-  if (r.extra) {
-    const log = 'fedramp-status-changelog.json';
-    const packages = 'fedramp-frc-cso-pkg.json';
-    const files = {};
-    for (const [path, blob] of Object.entries(r.extra)) {
-      files[path] = await source(r, path, blob, path);
-      localLinks.set(raw(r, path), 'json/' + path);
-    }
-    const classes = classBreakdown(files[log].certprocessstatuschangelog, r.date);
-    extra = `
+  const extra = october ? `
   <details>
-    <summary>Certification classes in the separate status log</summary>
-    <p>The log covers a different set of services. These counts use each product ID’s last transition before October 1. They overlap with the listings above and should be read separately.</p>
-    ${classes}
-    <p>Three certified records have no usable class. Two say “Unknown” and one says “Government Community Cloud.”</p>
-    <p><a href="${raw(r, log)}">Status log JSON</a> · <a href="${raw(r, packages)}">Package JSON</a></p>
-  </details>`;
-  }
+    <summary>How the impact levels map to classes</summary>
+    <p>The Marketplace file lists ${Authorized} services as “FedRAMP Authorized.” Each counts once as certified. This summary groups the file’s impact levels into classes.</p>
+    <p><b>Class B</b> includes ${impact['LI-SaaS']} LI-SaaS, ${impact.Low} Low and ${impact['20x Low']} at 20x Low.</p>
+    <p><b>Class C</b> includes ${impact.Moderate} Moderate and ${impact['20x Moderate']} at 20x Moderate.</p>
+    <p><b>Class D</b> includes ${impact.High} High.</p>
+  </details>` : '';
   const date = dateLabel(r.date);
   const change = r.fileCommit === r.commit ? '' : `
       <a href="${commit(r, r.fileCommit)}" aria-label="File change for ${date} on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>`;
@@ -141,15 +132,13 @@ for (const r of records) {
     </div>
   </div>
   <dl>
-    <dt>Status</dt><dd>${list(status, true)}</dd>
-    <dt>Authorized by impact</dt><dd>${list(impact)}</dd>
+    <dt>Status</dt><dd>${list(displayStatus, true)}</dd>
+    <dt>${october ? 'Certified by class' : 'Authorized by impact'}</dt><dd>${list(breakdown)}</dd>
   </dl>${extra}
 </article>`);
 }
 
-const newest = records[0];
-const html = template.replace('{{rows}}', rows.join('\n'))
-  .replace('{{readme}}', `https://github.com/${newest.repo}/blob/${newest.commit}/README.md`);
+const html = template.replace('{{rows}}', rows.join('\n'));
 let local = html;
 for (const [url, file] of localLinks) local = local.replace(url, file);
 const summary = csv.map(row => row.join(',')).join('\n') + '\n';
