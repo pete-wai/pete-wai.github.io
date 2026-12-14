@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FedRAMP Marketplace snapshots, 2020–2026</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: #fbf7ee; --ink: #282521; --body: #48443d;
+  --muted: #665f56; --line: #d7cfc0; --accent: #a63816;
+  font: 100%/1.55 system-ui, sans-serif;
+  background: var(--paper); color: var(--ink);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #24221f; --ink: #f6ebd7; --body: #e1d9ca;
+    --muted: #c4bba9; --line: #534e45; --accent: #fa8055;
+  }
+}
+* { box-sizing: border-box }
+body { width: min(56rem, 100% - 2.5rem); margin: auto; overflow-wrap: anywhere }
+h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; margin: 0; line-height: 1.1 }
+h1 { font-size: min(14vw, clamp(2.45rem, 7vw, 4rem)); letter-spacing: -.05em; text-wrap: balance }
+h2 { font-size: 1.72rem; letter-spacing: -.03em }
+p { margin: 0 }
+a, summary { color: var(--accent); text-underline-offset: .22em; font-weight: 550 }
+a:hover, summary:hover { color: var(--ink) }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+.skip { position: absolute; top: .5rem; background: var(--paper); padding: .5rem; transform: translateY(-150%) }
+.skip:focus { transform: none }
+header { padding: 1.4rem 0 1.7rem; border-bottom: 1px solid }
+.top, .heading, .links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 1rem }
+.top { justify-content: space-between; margin-bottom: .85rem; font-size: .9rem }
+.top span { display: flex; align-items: center; gap: .6rem; font-weight: 650; letter-spacing: .02em }
+svg { color: var(--accent) }
+header p { margin-top: .8rem; color: var(--body) }
+.top a, .links a { display: inline-flex; align-items: center; min-height: 2.75rem }
+main { font-variant-numeric: tabular-nums; container-type: inline-size }
+article { padding: 1rem 0 1.4rem; border-bottom: 1px solid var(--line); break-inside: avoid }
+.total { border-left: 1px solid var(--line); padding-left: 1rem; font-weight: 620; font-size: 1.05rem }
+.links { margin-left: auto; font-size: .93rem; gap: 0 1.35rem }
+dl { margin: .4rem 0 0; display: grid; grid-template-columns: 10rem 1fr; gap: .35rem 1rem }
+dt { color: var(--muted); font-size: .9rem; padding-top: .1rem }
+dd { margin: 0; color: var(--body) }
+dd span, details p span { display: inline-block }
+
+b { color: var(--ink); font-weight: 650 }
+details { margin-top: .7rem; font-size: .92rem; color: var(--body) }
+summary { cursor: pointer; width: fit-content; padding-block: .25rem }
+details p, footer p { margin-top: .65rem; max-width: 80ch }
+footer { padding: 1.8rem 0 3rem; font-size: .92rem; color: var(--body); border-top: 1px solid var(--ink) }
+footer h2 { color: var(--ink); font-size: 1.45rem }
+@container (width < 42rem) {
+  .heading { display: grid; grid-template-columns: 1fr auto; gap: .25rem .5rem }
+  h2 { font-size: 1.45rem }
+  .total { border: none; padding: 0; font-size: 1rem }
+  .links { grid-column: 1 / -1; margin: 0 }
+  dl { display: block; margin: 0 }
+  dt { margin-top: .5rem; font-weight: 600 }
+}
+@container (width < 20rem) { .heading { display: block } .total { display: block; margin-top: .25rem } }
+@media print { :root { color-scheme: light } .skip, .top a, .links { display: none } }
+</style>
+</head>
+<body>
+<a class="skip" href="#snapshots">Skip to snapshots</a>
+<header>
+  <div class="top">
+    <span><svg width="25" height="25" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M2 8 13 3l11 5-11 5zM2 13l11 5 11-5M2 18l11 5 11-5"/></svg> JSON archive · 2020–2026</span>
+    <a href="summary.csv" download>Summary CSV ↓</a>
+  </div>
+  <h1>FedRAMP Marketplace</h1>
+  <p>Each snapshot uses the last GitHub commit before 00:00 UTC on April 1 or October 1.</p>
+</header>
+<main id="snapshots" tabindex="-1">
+<article>
+  <div class="heading">
+    <h2><time datetime="2026-10-01">October 1, 2026</time></h2>
+    <span class="total">662 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/011828d4dc148f7921f23081abab88ab060976bf/data.json" aria-label="JSON for October 1, 2026">JSON</a>
+      <a href="https://github.com/FedRAMP/marketplace-fedramp-gov-data/commit/011828d4dc148f7921f23081abab88ab060976bf" aria-label="Commit for October 1, 2026 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/FedRAMP/marketplace-fedramp-gov-data/commit/fc9a0a63ba99e08282aaebd1f857d0f6c7dd6731" aria-label="File change for October 1, 2026 on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>533</b> authorized</span>, <span><b>68</b> ready</span>, <span><b>13</b> in process with FedRAMP</span>, <span><b>48</b> in process with agencies</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>44</b> LI-SaaS</span>, <span><b>8</b> Low</span>, <span><b>359</b> Moderate</span>, <span><b>94</b> High</span>, <span><b>14</b> at 20x Low</span>, <span><b>14</b> at 20x Moderate</span></dd>
+  </dl>
+  <details>
+    <summary>Certification classes in the separate status log</summary>
+    <p>The log covers a different set of services. These counts use each product ID’s last transition before October 1. They overlap with the listings above and should be read separately.</p>
+    <p><b>499 Authorized</b> · <span><b>63</b> Class B</span>, <span><b>346</b> Class C</span>, <span><b>90</b> Class D</span></p>
+    <p><b>43 FedRAMP Certified</b> · <span><b>3</b> Class A</span>, <span><b>4</b> Class B</span>, <span><b>27</b> Class C</span>, <span><b>6</b> Class D</span>, <span><b>3</b> unclassified</span></p>
+    <p>Three certified records have no usable class. Two say “Unknown” and one says “Government Community Cloud.”</p>
+    <p><a href="https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/011828d4dc148f7921f23081abab88ab060976bf/fedramp-status-changelog.json">Status log JSON</a> · <a href="https://raw.githubusercontent.com/FedRAMP/marketplace-fedramp-gov-data/011828d4dc148f7921f23081abab88ab060976bf/fedramp-frc-cso-pkg.json">Package JSON</a></p>
+  </details>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2026-04-01">April 1, 2026</time></h2>
+    <span class="total">633 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/GSA/marketplace-fedramp-gov-data/e6e15081e2855e2478e1b5e8ace1af0473de067d/data.json" aria-label="JSON for April 1, 2026">JSON</a>
+      <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/e6e15081e2855e2478e1b5e8ace1af0473de067d" aria-label="Commit for April 1, 2026 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>501</b> authorized</span>, <span><b>57</b> ready</span>, <span><b>75</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>46</b> LI-SaaS</span>, <span><b>7</b> Low</span>, <span><b>344</b> Moderate</span>, <span><b>81</b> High</span>, <span><b>20</b> at 20x Low</span>, <span><b>3</b> at 20x Moderate</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2025-10-01">October 1, 2025</time></h2>
+    <span class="total">611 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/GSA/marketplace-fedramp-gov-data/b20b44dc0410ef7a04b42b2b35903fdbe57d6a9a/data.json" aria-label="JSON for October 1, 2025">JSON</a>
+      <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/b20b44dc0410ef7a04b42b2b35903fdbe57d6a9a" aria-label="Commit for October 1, 2025 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>469</b> authorized</span>, <span><b>69</b> ready</span>, <span><b>73</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>47</b> LI-SaaS</span>, <span><b>7</b> Low</span>, <span><b>336</b> Moderate</span>, <span><b>69</b> High</span>, <span><b>10</b> at 20x Low</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2025-04-01">April 1, 2025</time></h2>
+    <span class="total">533 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/GSA/marketplace-fedramp-gov-data/dd2efccf3e7d433371ac55ee03f464a606f17a2d/data.json" aria-label="JSON for April 1, 2025">JSON</a>
+      <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/dd2efccf3e7d433371ac55ee03f464a606f17a2d" aria-label="Commit for April 1, 2025 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>391</b> authorized</span>, <span><b>43</b> ready</span>, <span><b>99</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>41</b> LI-SaaS</span>, <span><b>6</b> Low</span>, <span><b>290</b> Moderate</span>, <span><b>54</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2024-10-01">October 1, 2024</time></h2>
+    <span class="total">495 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/GSA/marketplace-fedramp-gov-data/83e86bf6749db3b0dacbe07a52062b3ac2fdf2c8/data.json" aria-label="JSON for October 1, 2024">JSON</a>
+      <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/83e86bf6749db3b0dacbe07a52062b3ac2fdf2c8" aria-label="Commit for October 1, 2024 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/f56ec1c027230b8e917902800b458ef111ec8bef" aria-label="File change for October 1, 2024 on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>349</b> authorized</span>, <span><b>28</b> ready</span>, <span><b>118</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>40</b> LI-SaaS</span>, <span><b>6</b> Low</span>, <span><b>264</b> Moderate</span>, <span><b>39</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2024-04-01">April 1, 2024</time></h2>
+    <span class="total">465 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/GSA/marketplace-fedramp-gov-data/ccdf109ff2a488a5379b8033b844c26099be5954/data.json" aria-label="JSON for April 1, 2024">JSON</a>
+      <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/ccdf109ff2a488a5379b8033b844c26099be5954" aria-label="Commit for April 1, 2024 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>334</b> authorized</span>, <span><b>28</b> ready</span>, <span><b>103</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>39</b> LI-SaaS</span>, <span><b>7</b> Low</span>, <span><b>255</b> Moderate</span>, <span><b>33</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2023-10-01">October 1, 2023</time></h2>
+    <span class="total">439 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/GSA/marketplace-fedramp-gov-data/ebca5b64d2aef8b49d8ead773d40db7c40996534/data.json" aria-label="JSON for October 1, 2023">JSON</a>
+      <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/ebca5b64d2aef8b49d8ead773d40db7c40996534" aria-label="Commit for October 1, 2023 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>320</b> authorized</span>, <span><b>19</b> ready</span>, <span><b>100</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>38</b> LI-SaaS</span>, <span><b>6</b> Low</span>, <span><b>248</b> Moderate</span>, <span><b>28</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2023-04-01">April 1, 2023</time></h2>
+    <span class="total">414 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/GSA/marketplace-fedramp-gov-data/4358cf427d0c1c23516aef5f2549a079f4a71f47/data.json" aria-label="JSON for April 1, 2023">JSON</a>
+      <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/4358cf427d0c1c23516aef5f2549a079f4a71f47" aria-label="Commit for April 1, 2023 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>306</b> authorized</span>, <span><b>18</b> ready</span>, <span><b>90</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>36</b> LI-SaaS</span>, <span><b>6</b> Low</span>, <span><b>238</b> Moderate</span>, <span><b>26</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2022-10-01">October 1, 2022</time></h2>
+    <span class="total">385 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/18F/fedramp-data/25d6062a41c3aa2e157cbd766c08e8a24c6f8071/data/data.json" aria-label="JSON for October 1, 2022">JSON</a>
+      <a href="https://github.com/18F/fedramp-data/commit/25d6062a41c3aa2e157cbd766c08e8a24c6f8071" aria-label="Commit for October 1, 2022 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/18F/fedramp-data/commit/708790b5047e44ffdbf6bddc8a137db8b1352bb2" aria-label="File change for October 1, 2022 on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>281</b> authorized</span>, <span><b>23</b> ready</span>, <span><b>81</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>36</b> LI-SaaS</span>, <span><b>6</b> Low</span>, <span><b>216</b> Moderate</span>, <span><b>23</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2022-04-01">April 1, 2022</time></h2>
+    <span class="total">365 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/18F/fedramp-data/66cd9bf5af94aad4b2271e5aa205fbd5dfc4c9a5/data/data.json" aria-label="JSON for April 1, 2022">JSON</a>
+      <a href="https://github.com/18F/fedramp-data/commit/66cd9bf5af94aad4b2271e5aa205fbd5dfc4c9a5" aria-label="Commit for April 1, 2022 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/18F/fedramp-data/commit/69c81c2e491a05dd3e89e79f590e67dd55285f8d" aria-label="File change for April 1, 2022 on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>255</b> authorized</span>, <span><b>32</b> ready</span>, <span><b>78</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>32</b> LI-SaaS</span>, <span><b>4</b> Low</span>, <span><b>197</b> Moderate</span>, <span><b>22</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2021-10-01">October 1, 2021</time></h2>
+    <span class="total">332 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/18F/fedramp-data/8ecf837dc1ffa65e9ab13242725a7831988fe6a4/data/data.json" aria-label="JSON for October 1, 2021">JSON</a>
+      <a href="https://github.com/18F/fedramp-data/commit/8ecf837dc1ffa65e9ab13242725a7831988fe6a4" aria-label="Commit for October 1, 2021 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/18F/fedramp-data/commit/6b4021597ed24e6c76a16e2763437fbb1177fafb" aria-label="File change for October 1, 2021 on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>238</b> authorized</span>, <span><b>33</b> ready</span>, <span><b>61</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>27</b> LI-SaaS</span>, <span><b>5</b> Low</span>, <span><b>185</b> Moderate</span>, <span><b>21</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2021-04-01">April 1, 2021</time></h2>
+    <span class="total">305 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/18F/fedramp-data/66efe51a953037f1d749c59ba7f28d76136b752c/data/data.json" aria-label="JSON for April 1, 2021">JSON</a>
+      <a href="https://github.com/18F/fedramp-data/commit/66efe51a953037f1d749c59ba7f28d76136b752c" aria-label="Commit for April 1, 2021 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/18F/fedramp-data/commit/0704b72cff5774a0ea6007ca5ab804b7971cd11d" aria-label="File change for April 1, 2021 on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>217</b> authorized</span>, <span><b>33</b> ready</span>, <span><b>55</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>24</b> LI-SaaS</span>, <span><b>4</b> Low</span>, <span><b>172</b> Moderate</span>, <span><b>17</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2020-10-01">October 1, 2020</time></h2>
+    <span class="total">276 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/18F/fedramp-data/50768a5ef3a1c5882950c4aa14cc375cb68ab5d6/data/data.json" aria-label="JSON for October 1, 2020">JSON</a>
+      <a href="https://github.com/18F/fedramp-data/commit/50768a5ef3a1c5882950c4aa14cc375cb68ab5d6" aria-label="Commit for October 1, 2020 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/18F/fedramp-data/commit/131793646589b8cae9c3f926f8a8765446dcde7c" aria-label="File change for October 1, 2020 on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>203</b> authorized</span>, <span><b>26</b> ready</span>, <span><b>47</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>20</b> LI-SaaS</span>, <span><b>4</b> Low</span>, <span><b>163</b> Moderate</span>, <span><b>16</b> High</span></dd>
+  </dl>
+</article>
+<article>
+  <div class="heading">
+    <h2><time datetime="2020-04-01">April 1, 2020</time></h2>
+    <span class="total">255 services</span>
+    <div class="links">
+      <a href="https://raw.githubusercontent.com/18F/fedramp-data/d27fb56d53a5b11ab6403c73bb58c96c3eaad26b/data/data.json" aria-label="JSON for April 1, 2020">JSON</a>
+      <a href="https://github.com/18F/fedramp-data/commit/d27fb56d53a5b11ab6403c73bb58c96c3eaad26b" aria-label="Commit for April 1, 2020 on GitHub">Commit&nbsp;<span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/18F/fedramp-data/commit/e07ce0a49f529c95ae5f8f476a07064aac894690" aria-label="File change for April 1, 2020 on GitHub">File change&nbsp;<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <dl>
+    <dt>Status</dt><dd><span><b>179</b> authorized</span>, <span><b>22</b> ready</span>, <span><b>54</b> in process</span></dd>
+    <dt>Authorized by impact</dt><dd><span><b>16</b> LI-SaaS</span>, <span><b>4</b> Low</span>, <span><b>146</b> Moderate</span>, <span><b>13</b> High</span></dd>
+  </dl>
+</article>
+</main>
+<footer>
+  <h2>How the counts work</h2>
+  <p>Each service has one package ID. Status counts add up to the total. Impact counts cover only authorized services.</p>
+  <p>“Commit” opens the last repository commit before the cutoff. When an earlier commit last changed the JSON, “File change” opens that commit.</p>
+  <p>The six 2020–2022 snapshots come from <a href="https://github.com/18F/fedramp-data/tree/master">18F’s <code>master</code> branch</a>. Each final commit followed the JSON update by a few seconds and left the file unchanged. These files list services under <code>Providers</code>. “Compliant” counts as authorized. The April 2020 LI-SaaS count includes two services still pursuing Moderate authorization.</p>
+  <p>The April 2023 through April 2026 snapshots use <code>Products</code> from <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/64dad974aa311e48f67210b4f2c564bef2d61779">GSA</a>. When <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/d672c679945cb0a84c047729f88c0a8579587a1b">GSA retired its repository</a> in May 2026, FedRAMP took over. The October 2026 snapshot uses <a href="https://github.com/FedRAMP/marketplace-fedramp-gov-data/blob/011828d4dc148f7921f23081abab88ab060976bf/README.md">FedRAMP’s legacy export</a>. Its separate status log also includes services outside that export.</p>
+  <p>Unofficial, AI-generated historical summary. Check the linked records for the original data.</p>
+</footer>
+</body>
+</html>
