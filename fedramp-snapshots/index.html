@@ -35,6 +35,7 @@ header { padding: 1.4rem 0 1.7rem; border-bottom: 1px solid }
 .top span { display: flex; align-items: center; gap: .6rem; font-weight: 650; letter-spacing: .02em }
 svg { color: var(--accent) }
 header p { margin-top: .8rem; color: var(--body) }
+header p a { display: inline-block }
 .top a, .links a { display: inline-flex; align-items: center; min-height: 2.75rem }
 main { font-variant-numeric: tabular-nums; container-type: inline-size }
 article { padding: 1rem 0 1.4rem; border-bottom: 1px solid var(--line); break-inside: avoid }
@@ -51,6 +52,19 @@ summary { cursor: pointer; width: fit-content; padding-block: .25rem }
 details p, footer p { margin-top: .65rem; max-width: 80ch }
 footer { padding: 1.8rem 0 3rem; font-size: .92rem; color: var(--body); border-top: 1px solid var(--ink) }
 footer h2 { color: var(--ink); font-size: 1.45rem }
+#history { scroll-margin-top: 1rem; margin-bottom: 1.75rem; container-type: inline-size }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; text-align: left }
+th, td { border-bottom: 1px solid var(--line); padding: .65rem .65rem .65rem 0; vertical-align: top }
+th { color: var(--ink); font-weight: 650 }
+th:last-child, td:last-child { padding-right: 0 }
+@container (width < 32rem) {
+  thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+  table, tbody, tr, th, td { display: block }
+  tr { padding: .65rem 0; border-bottom: 1px solid var(--line) }
+  th, td { padding: 0; border: 0 }
+  td:first-of-type::before { content: "First full export " }
+  td:last-child::before { content: "Snapshots " }
+}
 @container (width < 42rem) {
   .heading { display: grid; grid-template-columns: 1fr auto; gap: .25rem .5rem }
   h2 { font-size: 1.45rem }
@@ -71,7 +85,7 @@ footer h2 { color: var(--ink); font-size: 1.45rem }
     <a href="summary.csv" download>Summary CSV ↓</a>
   </div>
   <h1>FedRAMP Marketplace</h1>
-  <p>Each snapshot uses the last GitHub commit before 00:00 UTC on April 1 or October 1.</p>
+  <p>Each snapshot uses the last GitHub commit before 00:00 UTC on April 1 or October 1. <a href="#history">Repository history</a></p>
 </header>
 <main id="snapshots" tabindex="-1">
 <article>
@@ -288,11 +302,25 @@ footer h2 { color: var(--ink); font-size: 1.45rem }
 </article>
 </main>
 <footer>
+  <section id="history" aria-labelledby="history-title" tabindex="-1">
+    <h2 id="history-title">Repository history</h2>
+    <p>This archive switches sources when the next repository first publishes a full JSON export with service names, statuses and impact levels. Each date links to that first commit.</p>
+    <table aria-labelledby="history-title">
+      <thead><tr><th scope="col">Source</th><th scope="col">First full export</th><th scope="col">Snapshots here</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">18F</th><td><a href="https://github.com/18F/fedramp-data/commit/d8c156126ab8d8b7a82382037df9aaffbdd14c5b"><time datetime="2016-06-16">June 16, 2016</time></a></td><td>April 2020 – October 2022</td></tr>
+        <tr><th scope="row">GSA</th><td><a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/64dad974aa311e48f67210b4f2c564bef2d61779"><time datetime="2023-02-15">February 15, 2023</time></a></td><td>April 2023 – April 2026</td></tr>
+        <tr><th scope="row">FedRAMP</th><td><a href="https://github.com/FedRAMP/marketplace-fedramp-gov-data/commit/97b65897709b6891141d48284324774de28799e6"><time datetime="2026-04-14">April 14, 2026</time></a></td><td>October 2026</td></tr>
+      </tbody>
+    </table>
+    <p>18F’s earlier JSON exports lacked service names. The June 16 export reached <a href="https://github.com/18F/fedramp-data/commit/0f1cc6e8d02169c3cc157e8a340d7adebf152e81"><code>master</code> that day</a>. The first export at <a href="https://github.com/18F/fedramp-data/commit/633aa5155328c8a295f6c48507b064400770a67d"><code>data/data.json</code> followed on June 23</a>.</p>
+    <p>Publication periods overlap. 18F continued automated updates after GSA began publishing. FedRAMP published its first export on April 14, 2026, and <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/d672c679945cb0a84c047729f88c0a8579587a1b">GSA retired its repository on May 19, 2026</a>.</p>
+  </section>
   <h2>How the counts work</h2>
   <p>Each service has one package ID. Status counts add up to the total. Impact counts cover only authorized services.</p>
   <p>“Commit” opens the last repository commit before the cutoff. When an earlier commit last changed the JSON, “File change” opens that commit.</p>
   <p>The six 2020–2022 snapshots come from <a href="https://github.com/18F/fedramp-data/tree/master">18F’s <code>master</code> branch</a>. Each final commit followed the JSON update by a few seconds and left the file unchanged. These files list services under <code>Providers</code>. “Compliant” counts as authorized. The April 2020 LI-SaaS count includes two services still pursuing Moderate authorization.</p>
-  <p>The April 2023 through April 2026 snapshots use <code>Products</code> from <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/64dad974aa311e48f67210b4f2c564bef2d61779">GSA</a>. When <a href="https://github.com/GSA/marketplace-fedramp-gov-data/commit/d672c679945cb0a84c047729f88c0a8579587a1b">GSA retired its repository</a> in May 2026, FedRAMP took over. The October 2026 snapshot uses <a href="https://github.com/FedRAMP/marketplace-fedramp-gov-data/blob/011828d4dc148f7921f23081abab88ab060976bf/README.md">FedRAMP’s legacy export</a>. Its separate status log also includes services outside that export.</p>
+  <p>From April 2023 onward, counts use <code>Products</code>. The October 2026 snapshot uses <a href="https://github.com/FedRAMP/marketplace-fedramp-gov-data/blob/011828d4dc148f7921f23081abab88ab060976bf/README.md">FedRAMP’s legacy export</a>. Its separate status log also includes services outside that export.</p>
   <p>Unofficial, AI-generated historical summary. Check the linked records for the original data.</p>
 </footer>
 </body>
