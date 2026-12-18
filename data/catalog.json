@@ -1,5 +1,32 @@
 [
   {
+    "repositoryId": 1501358654,
+    "repository": "pete-wai/farmbill",
+    "slug": "farmbill",
+    "url": "https://pwai.dev/farmbill/",
+    "deploymentId": 8649476482,
+    "deployedRevision": "a137464182f51d77cd7fa7bd44ae32697f7d4f41",
+    "publishedAt": "2026-12-18T00:09:43Z",
+    "evidenceUrl": "https://api.github.com/repos/pete-wai/farmbill/deployments/8649476482/statuses",
+    "title": "Farm Bill 2026 — Conservation",
+    "type": "Research",
+    "description": "Read the conservation title with proposed changes from H.R. 11270 highlighted and linked to the text before the Senate.",
+    "illustration": "sources/illustrations/farmbill.svg",
+    "screenshot": {
+      "path": "sources/screenshots/farmbill.jpg",
+      "url": "https://pwai.dev/farmbill/",
+      "capturedAt": "2026-12-18T00:10:35.826Z",
+      "deployedRevision": "a137464182f51d77cd7fa7bd44ae32697f7d4f41",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "scrollY": 0,
+      "tool": "cua_repl Google Chrome extension",
+      "reviewed": true
+    }
+  },
+  {
     "repositoryId": 1492967325,
     "repository": "pete-wai/fr-lookback",
     "slug": "fr-lookback",

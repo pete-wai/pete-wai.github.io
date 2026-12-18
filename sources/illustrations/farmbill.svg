@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <style>
+    svg { color:#282521; --paper:#fbf7ee; --rust:#c34a27 }
+    @media (prefers-color-scheme:dark) { svg { color:#f6ebd7; --paper:#24221f; --rust:#fa8055 } }
+  </style>
+  <g fill="var(--paper)" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="90" cy="35" r="19" fill="var(--rust)"/>
+    <path d="M8 75Q48 34 119 66L115 84Q58 54 8 81Z"/>
+    <path d="M8 76Q59 54 119 61L115 82Q64 63 8 86Z"/>
+    <path d="M8 78Q68 60 116 74L113 89Q47 69 8 86Z"/>
+    <path d="M8 78Q65 69 115 88L100 102Q58 78 8 85Z"/>
+    <path d="M8 80Q58 74 104 99L85 110Q49 84 11 86Z"/>
+    <path d="M9 81Q50 80 88 109L63 116Q33 89 12 88Z"/>
+    <path d="M12 85Q35 86 67 115L43 112Q27 98 18 96Z"/>
+    <path d="M20 90Q31 94 50 111M69 64q23-9 45-9M86 75l29 6m-50 2q12 3 30 13" fill="none" stroke-width="1.8"/>
+    <path d="M40 102Q47 64 31 23" fill="none" stroke-width="3.2"/>
+    <path d="M42 78Q22 76 14 49q24 9 28 29Zm0-8q-2-25 19-35-2 21-19 35Z" fill="currentColor"/>
+    <path d="M38 63Q22 58 20 38q18 5 18 25Zm0-9q-4-17 12-31 3 22-12 31Z"/>
+    <path d="M35 46Q17 40 16 23q18 6 19 23Zm0-7q-4-16 8-26 5 17-8 26Z"/>
+    <path d="M32 30Q20 21 25 6q13 10 7 24Z"/>
+  </g>
+</svg>
