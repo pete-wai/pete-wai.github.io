@@ -5,6 +5,12 @@
     "height": 112,
     "bytes": 1275
   },
+  "fedramp-community": {
+    "path": "assets/images/fedramp-community-cd29ab048dd1.svg",
+    "width": 112,
+    "height": 112,
+    "bytes": 1130
+  },
   "fr-lookback": {
     "path": "assets/images/fr-lookback-b8ff16fa29af.svg",
     "width": 112,
@@ -16,6 +22,12 @@
     "width": 112,
     "height": 112,
     "bytes": 1256
+  },
+  "frdocs": {
+    "path": "assets/images/frdocs-4bb81bf0a2c8.svg",
+    "width": 112,
+    "height": 112,
+    "bytes": 1314
   },
   "inforegs-web": {
     "path": "assets/images/inforegs-web-384880a28a0e.svg",

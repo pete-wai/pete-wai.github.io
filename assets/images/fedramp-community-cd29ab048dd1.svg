@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <style>
+    svg { color:#282521; --paper:#fbf7ee; --rust:#c34a27 }
+    @media (prefers-color-scheme:dark) { svg { color:#f6ebd7; --paper:#24221f; --rust:#fa8055 } }
+  </style>
+  <g fill="var(--paper)" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-15 65 64)">
+      <path fill="currentColor" d="M18 69h18l6 14-4 4 6 16q-10 5-16 3l-8-23Z"/>
+      <path stroke="var(--paper)" fill="none" stroke-width="2" d="m28 84 5 15"/>
+      <rect x="6" y="54" width="18" height="17" rx="6"/>
+      <rect x="14" y="47" width="31" height="31" rx="6"/>
+      <path d="M36 47Q55 44 84 25v75Q56 80 36 78Z"/>
+      <path d="M43 71q18 5 30 13M21 55v15m6-15v15" fill="none" stroke-width="2"/>
+      <ellipse cx="84" cy="62.5" rx="12" ry="38" fill="var(--rust)"/>
+      <ellipse cx="85" cy="62.5" rx="6.5" ry="29" fill="currentColor"/>
+      <path d="M83 54q11 0 11 8t-11 9Z" fill="var(--paper)" stroke-width="2"/>
+      <path d="m101 41 9-9m-7 30h15m-17 21 10 8" fill="none" stroke-width="3.4"/>
+    </g>
+  </g>
+</svg>
